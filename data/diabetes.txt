@@ -1,0 +1,22 @@
+Topic: Diabetes Overview and Blood Sugar Regulation
+Source Name: Centers for Disease Control and Prevention (CDC)
+Source URL: https://www.cdc.gov/diabetes/about
+Last Reviewed: 2026-12-14 (Marked for editorial review against official CDC source)
+---
+
+Introduction to Diabetes
+Diabetes is a chronic long-term health condition that affects how the body turns food into energy. Most of the food a person eats is broken down into glucose, a form of sugar, and released into the bloodstream. When blood sugar levels rise, the pancreas receives a signal to release insulin into the blood.
+
+The Role of Insulin
+Insulin is a hormone produced by the pancreas. It acts like a key that allows blood glucose to enter the body's cells so it can be used for energy. When a person has diabetes, the body either does not produce enough insulin or cannot use the insulin it makes effectively. As a result, excess glucose stays in the bloodstream instead of entering cells. Over time, persistently high blood sugar levels can contribute to serious health complications such as heart disease, vision loss, nerve damage, and kidney disease.
+
+Main Types of Diabetes
+Type 1 diabetes is thought to result from an autoimmune reaction in which the immune system mistakenly attacks insulin-producing beta cells in the pancreas. Because the body produces little to no insulin, people with type 1 diabetes require daily insulin therapy to survive. Symptoms of type 1 diabetes can develop quickly, often within weeks or months, and it is commonly diagnosed in children, teens, or young adults, though it can occur at any age. Currently, there is no known way to prevent type 1 diabetes.
+
+Type 2 diabetes accounts for approximately 90 to 95 percent of all diagnosed diabetes cases. In type 2 diabetes, cells become less responsive to insulin, a condition known as insulin resistance. Initially, the pancreas compensates by producing extra insulin, but over time it may not keep pace, causing blood glucose to climb. Type 2 diabetes develops gradually over many years and is often diagnosed in adults, though younger populations are increasingly affected. Prediabetes occurs when blood sugar levels are higher than normal but not yet high enough for a type 2 diabetes diagnosis.
+
+Common Symptoms and Risk Factors
+Common signs associated with elevated blood sugar include frequent urination, increased thirst, unexplained weight loss, increased hunger, blurred vision, fatigue, slow-healing sores, and frequent infections. Risk factors for type 2 diabetes include being overweight, being age 45 or older, having a family history of type 2 diabetes, low physical activity levels, and a history of gestational diabetes during pregnancy.
+
+General Prevention and Healthy Lifestyle Habits
+While type 1 diabetes cannot currently be prevented, type 2 diabetes can often be prevented or delayed through sustainable lifestyle habits. General public health guidance encourages eating a balanced diet rich in vegetables, whole grains, lean proteins, and dietary fiber while limiting added sugars and refined carbohydrates. Regular physical activity, maintaining a healthy weight, avoiding tobacco use, and attending routine health screenings for blood glucose and A1C levels support metabolic health. Anyone concerned about blood sugar symptoms or diabetes management should consult a qualified healthcare professional.
